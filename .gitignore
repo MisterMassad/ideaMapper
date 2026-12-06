@@ -1,2 +1,12 @@
-node_modules
-mindmap-b858f-firebase-adminsdk-fbsvc-e75d6ad047.json
+node_modules/
+build/
+coverage/
+.env
+.env.*
+!.env.example
+supa.env
+*firebase-adminsdk*.json
+__pycache__/
+.DS_Store
+Thumbs.db
+npm-debug.log*
