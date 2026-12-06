@@ -9,9 +9,10 @@
     "react-router-dom": "^7.0.2"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  }
+    "start": "npm --prefix client start",
+    "server": "npm --prefix server start",
+    "build": "npm --prefix client run build",
+    "test": "npm --prefix client test"
+  },
+  "private": true
 }
